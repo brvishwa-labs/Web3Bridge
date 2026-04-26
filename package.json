@@ -1,0 +1,17 @@
+{
+  "name": "web3bridge",
+  "version": "1.0.0",
+  "description": "CSV to Smart Contract — Convert traditional data into blockchain smart contracts",
+  "scripts": {
+    "dev": "concurrently --names \"HARDHAT,SERVER,CLIENT\" --prefix-colors \"yellow,green,cyan\" \"npm run hardhat:node\" \"npm run server\" \"npm run client\"",
+    "hardhat:node": "npx hardhat node",
+    "server": "cd server && node server.js",
+    "client": "cd client && npm run dev",
+    "install:all": "npm install && cd server && npm install && cd ../client && npm install"
+  },
+  "dependencies": {
+    "hardhat": "^2.22.0",
+    "@nomicfoundation/hardhat-toolbox": "^5.0.0",
+    "concurrently": "^8.2.2"
+  }
+}
